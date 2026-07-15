@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learning Journey | Ahnad Sani Alhassan</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #14101d;
+    color: #e2dced;
+    line-height: 1.6;
+  }
+
+  a {
+    color: #c9a6ff;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  /* --- Simple site nav, swap hrefs for your actual pages --- */
+
+  nav.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 18px 40px;
+    background-color: #1c1630;
+    border-bottom: 1px solid #382c52;
+  }
+
+  nav.site-nav a {
+    color: #ded9ec;
+    font-weight: 600;
+    font-size: 0.95em;
+  }
+
+  nav.site-nav a.active {
+    color: #b388ff;
+  }
+
+  main {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 50px 30px 80px 30px;
+  }
+
+  h1 {
+    color: #b388ff;
+    font-size: 2.2em;
+    margin-bottom: 10px;
+  }
+
+  .intro {
+    color: #b8afce;
+    margin-bottom: 40px;
+    max-width: 600px;
+  }
+
+  /* --- Certificate showcase card --- */
+
+  .certificate-card {
+    background: linear-gradient(135deg, #241c3a, #1a1428);
+    border: 1px solid #43356b;
+    border-radius: 12px;
+    padding: 35px;
+    margin-bottom: 45px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+  }
+
+  .certificate-card .badge {
+    display: inline-block;
+    background-color: #8a4fff;
+    color: #fff;
+    font-size: 0.75em;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+  }
+
+  .certificate-card h2 {
+    margin: 0 0 6px 0;
+    font-size: 1.5em;
+    color: #f1ecff;
+  }
+
+  .certificate-card .recipient {
+    font-size: 1.1em;
+    color: #d9c9ff;
+    margin-bottom: 4px;
+  }
+
+  .certificate-card .issue-date {
+    color: #9d92b8;
+    font-size: 0.9em;
+    margin-bottom: 20px;
+  }
+
+  .certificate-card .cert-link {
+    display: inline-block;
+    background-color: #8a4fff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9em;
+  }
+
+  .certificate-card .cert-link:hover {
+    background-color: #7a3ff0;
+    text-decoration: none;
+  }
+
+  /* --- Timeline of the journey --- */
+
+  .timeline {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-left: 2px solid #382c52;
+  }
+
+  .timeline li {
+    position: relative;
+    padding: 0 0 30px 30px;
+  }
+
+  .timeline li::before {
+    content: "";
+    position: absolute;
+    left: -7px;
+    top: 4px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #b388ff;
+    border: 2px solid #14101d;
+  }
+
+  .timeline h3 {
+    margin: 0 0 6px 0;
+    color: #ded9ec;
+    font-size: 1.1em;
+  }
+
+  .timeline p {
+    margin: 0;
+    color: #b8afce;
+    font-size: 0.95em;
+  }
+
+  .timeline .date-tag {
+    display: inline-block;
+    color: #8a4fff;
+    font-size: 0.8em;
+    font-weight: 700;
+    margin-bottom: 4px;
+    letter-spacing: 0.5px;
+  }
+
+  section {
+    margin-bottom: 50px;
+  }
+
+  section > h2 {
+    color: #b388ff;
+    font-size: 1.4em;
+    border-bottom: 1px solid #382c52;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+  }
+
+  /* --- Media query for smaller screens --- */
+
+  @media (max-width: 600px) {
+    nav.site-nav {
+      padding: 15px 20px;
+      gap: 14px;
+    }
+
+    main {
+      padding: 35px 20px 60px 20px;
+    }
+
+    .certificate-card {
+      padding: 25px 20px;
+    }
+
+    h1 {
+      font-size: 1.7em;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="index.html">Home</a>
+  <a href="projects.html">Projects</a>
+  <a href="about.html">About</a>
+  <a href="learning-journey.html" class="active">Learning Journey</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+  <h1>My Learning Journey</h1>
+  <p class="intro">A running record of the courses and certifications I've picked up outside of class, starting with freeCodeCamp's Responsive Web Design curriculum.</p>
+
+  <div class="certificate-card">
+    <span class="badge">Certification Earned</span>
+    <h2>Responsive Web Design</h2>
+    <p class="recipient">Ahnad Sani Alhassan</p>
+    <p class="issue-date">Developer Certification issued July 15, 2026</p>
+    <a class="cert-link" href="https://www.freecodecamp.org/certification/fcc-b4970674-cc25-4ccd-9d66-7c93fa9e1fc9/responsive-web-design-v9" target="_blank" rel="noopener noreferrer">View Certificate on freeCodeCamp</a>
+  </div>
+
+  <section>
+    <h2>How I Got Here</h2>
+    <ul class="timeline">
+      <li>
+        <span class="date-tag">Course Start</span>
+        <h3>Enrolled in Responsive Web Design</h3>
+        <p>Began working through freeCodeCamp's curriculum alongside my IFT203 coursework, focused on core HTML and CSS fundamentals.</p>
+      </li>
+      <li>
+        <span class="date-tag">Along the Way</span>
+        <h3>Practiced with real layouts</h3>
+        <p>Worked through flexbox, CSS Grid, and responsive design principles by building small practice projects and revisiting my own portfolio pages.</p>
+      </li>
+      <li>
+        <span class="date-tag">July 15, 2026</span>
+        <h3>Certified in Responsive Web Design</h3>
+        <p>Completed the certification exam and earned the Responsive Web Design Developer Certification from freeCodeCamp.</p>
+      </li>
+      <li>
+        <span class="date-tag">Next Steps</span>
+        <h3>Continuing to build</h3>
+        <p>Applying what I learned back into this portfolio site, and looking ahead to freeCodeCamp's JavaScript Algorithms and Data Structures course.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What I Took Away</h2>
+    <p style="color:#b8afce;">This course reinforced habits I now use across every page of this site: writing semantic HTML, keeping a consistent shared stylesheet, and testing layouts across screen sizes with media queries rather than assuming one fixed viewport.</p>
+  </section>
+</main>
+
+</body>
+</html>
